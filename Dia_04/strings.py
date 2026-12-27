@@ -66,3 +66,5 @@ mensaje="     hola quiero 2 polos negros talla M    "
 mensaje_limpio = mensaje.strip()
 print(mensaje_limpio)
 print("¿Pide polos?:","polo" in mensaje_limpio.lower())
+
+#los strings son valores de texto sirve para guardar palabras,frases,parrafos (no son editables y siguen una secuencia de orden).

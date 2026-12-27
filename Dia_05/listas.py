@@ -60,3 +60,6 @@ pedido=pedido.split(", ")
 print(pedido)
 print(pedido.count("polo"))
 print(len(pedido))
+
+
+# las listas abarcan mayor cantidad de datos, ya sean strings,floats,ints,etc. permiten repetidos y son editables (es como lo indica una lista donde vas rellenando datos que necesites en conjunto).

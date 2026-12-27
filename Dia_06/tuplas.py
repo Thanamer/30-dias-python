@@ -47,3 +47,7 @@ ingreso = ingreso.strip()
 print("¿La talla esta dentro de las que tenemos?:", ingreso in TALLAS)
 
 # frutas[0]="kiwi" → TypeError: las tuplas no se pueden modificar
+
+
+
+# las tuplas a diferencia de las listas no son editables si no que son un conjunto de valores ya preestablecidos y fijos (cuentan con un orden y permiten valores repetidos).
